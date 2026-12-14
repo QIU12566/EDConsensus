@@ -10,3 +10,5 @@ results/
 .env
 .DS_Store
 Thumbs.db
+
+EDConsensus-*-offline.zip*

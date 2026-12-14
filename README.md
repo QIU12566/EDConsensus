@@ -49,6 +49,16 @@ ylabel('Load 29 (MW)')
 test_ed
 ```
 
+## Offline distribution
+
+Download the [release bundle](https://github.com/QIU12566/EDConsensus/releases) named
+`EDConsensus-0.1.0-offline.zip` and its SHA-256 file. Extract the archive and open
+`results/index.html` to inspect all 15 figures and the CSV traces offline.
+The bundle includes a Python wheel and the portable CLI under `dist/`.
+The automatic source archives contain the code for regenerating these outputs.
+The [build workflow](.github/workflows/offline.yml) checks the numerical tables
+and the dimensions of all 12 trajectories before packaging them.
+
 ## Experiments
 
 | Case | Change from the base case | Steps | Duration |
