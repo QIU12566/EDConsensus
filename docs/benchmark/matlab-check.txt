@@ -1,0 +1,12 @@
+analytical/case1.csv values=18963 max_abs=2.38742359215e-12
+analytical/case2.csv values=50463 max_abs=4.32009983342e-12
+analytical/case3.csv values=18963 max_abs=1.93267624127e-12
+analytical/case4.csv values=63063 max_abs=2.55795384874e-12
+reference/case1.csv values=18963 max_abs=1.36424205266e-12
+reference/case2.csv values=50463 max_abs=3.97903932026e-12
+reference/case3.csv values=18963 max_abs=1.22568621919e-12
+reference/case4.csv values=63063 max_abs=2.45137243837e-12
+physical/case1.csv values=18963 max_abs=9.09494701773e-13
+physical/case2.csv values=50463 max_abs=1.3073986338e-12
+physical/case3.csv values=18963 max_abs=9.09494701773e-13
+physical/case4.csv values=63063 max_abs=1.36424205266e-12

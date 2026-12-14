@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edconsensus"
+version = "0.1.0"
+description = "Reproducible consensus economic dispatch with flexible loads and network events"
+readme = "README.md"
+authors = [{name="QIU12566"}]
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["distributed-optimization", "economic-dispatch", "multi-agent", "consensus"]
+license = "MIT"
+license-files = ["LICENSE", "NOTICE.md"]
+
+[project.optional-dependencies]
+plots = ["numpy>=1.23", "matplotlib>=3.7"]
+
+[project.scripts]
+edconsensus = "edconsensus.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
+
+[tool.setuptools.package-data]
+edconsensus = ["data/*.csv"]

@@ -1,0 +1,22 @@
+name: Python reproducibility
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  dispatch:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install .
+      - run: python -m unittest discover -s tests -v
+      - run: python tools/build_zipapp.py
+      - run: python dist/edconsensus.pyz --mode all --study --out runs/ci
